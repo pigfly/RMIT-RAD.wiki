@@ -18,11 +18,11 @@ This appears to be a regression in the `2.141` release. If pin to version `2.140
 
 #### Environment
 
-Key	Value
-OS	Windows Home/Linux...
-Ruby	2.6.3
-Rails   5.1.3
-Bundler?	false
-Git	git version 2.21.1 (Apple Git-122.3)
-Installation Source	/usr/local/bin/docker
-Host	Mac OS X 10.15.3 (19D76)
+| Key                 | Value                                |
+|---------------------|--------------------------------------|
+| OS                  | Windows Home/Linux...                |
+| Ruby                | 2.6.3                                |
+| Bundler?            | false                                |
+| Git                 | git version 2.21.1 (Apple Git-122.3) |
+| Rails               | 5.1.3                                |
+| Installation Source | /usr/local/bin/docker                |
